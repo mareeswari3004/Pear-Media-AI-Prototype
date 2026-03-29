@@ -1,0 +1,91 @@
+/* App.css */
+
+/* General body style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Main container */
+div {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 700px;
+  width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+button {
+  margin: 5px 5px 20px 0;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Active tab styling */
+button.active {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Text areas */
+textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+/* Paragraph for analysis */
+p {
+  background: #f0f0f0;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Image display */
+img {
+  display: block;
+  margin-top: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  max-width: 100%;
+}
+
+/* Workflow sections spacing */
+h2 {
+  color: #444;
+  margin-bottom: 15px;
+}

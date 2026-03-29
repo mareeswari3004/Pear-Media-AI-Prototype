@@ -1,0 +1,72 @@
+/* Workflow.css */
+
+/* Container for each workflow */
+.workflow-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.workflow-container h2 {
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Textarea styling */
+.workflow-container textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 15px;
+  transition: border 0.2s;
+}
+
+.workflow-container textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Buttons */
+.workflow-container button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 10px;
+}
+
+.workflow-container button:hover {
+  background: #0056b3;
+}
+
+/* Analysis text for ImageWorkflow */
+.workflow-container p {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Image styling */
+.workflow-container img {
+  display: block;
+  margin: 20px auto 0 auto;
+  max-width: 100%;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
